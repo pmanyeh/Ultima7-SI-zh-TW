@@ -504,7 +504,7 @@ labelFunc0411_0822:
 	UI_remove_answer("感謝");
 	message("「謝謝你救了我。現在我不再被囚禁在石頭裡，可以繼續我的研究了。一定有辦法可以阻止無序災厄 Shamino ！」");
 	say();
-	var0008 = Func0992(0x0001, "「先生，我們在尋找巨蛇卷軸。」", "「先生，我在尋找巨蛇卷軸。」", false);
+	var0008 = Func0992(0x0001, "@先生，我們在尋找巨蛇卷軸。@", "@先生，我在尋找巨蛇卷軸。@", false);
 	UI_set_conversation_slot(0x0000);
 	message("「那卷古老的卷軸？我警告你——那完全是用曾經居住在這片土地上的惡魔的古老符文寫成的。我一個字也看不懂。」");
 	say();
@@ -528,19 +528,19 @@ labelFunc0411_089D:
 	case "法術書" attend labelFunc0411_0B03:
 	UI_remove_answer("法術書");
 	if (!(!gflags[0x00DE])) goto labelFunc0411_08BB;
-	message("「給我帶三株新鮮的曼德拉草根來，我就給你一本法術書。那些草根可以在僧侶島上找到。」");
+	message("「給我帶三株新鮮的曼陀羅根來，我就給你一本法術書。那些草根可以在僧侶島上找到。」");
 	say();
 	gflags[0x00DE] = true;
 labelFunc0411_08BB:
 	if (!Func097D(0xFE9B, 0x0001, 0x034A, 0xFE99, 0x0003)) goto labelFunc0411_0AF5;
 	if (!(!Func097D(0xFE9B, 0x0003, 0x034A, 0xFE99, 0x0003))) goto labelFunc0411_08F7;
-	message("「這些草根的數量不足以製作一本法術書。回到僧侶島去，當你再來時，帶上三株曼德拉草根。」");
+	message("「這些草根的數量不足以製作一本法術書。回到僧侶島去，當你再來時，帶上三株曼陀羅根。」");
 	say();
 	Func097F(0xFFEF, "@回去！@", 0x0000);
 	abort;
 labelFunc0411_08F7:
 	if (!gflags[0x026D]) goto labelFunc0411_0ADD;
-	message("「我看到你帶來了曼德拉草根。但我仍然有些猶豫…如果你真的是個法師，你就能回答我的四個問題。」");
+	message("「我看到你帶來了曼陀羅根。但我仍然有些猶豫…如果你真的是個法師，你就能回答我的四個問題。」");
 	say();
 	if (!Func098C()) goto labelFunc0411_0ABC;
 	message("「原諒我的多疑。但你會明白我對我的職責很認真。我現在就為你變出一本法術書。」");
@@ -605,9 +605,9 @@ labelFunc0411_0AF2:
 	goto labelFunc0411_0B03;
 labelFunc0411_0AF5:
 	if (!gflags[0x00DE]) goto labelFunc0411_0B03;
-	message("「沒有曼德拉草根，我什麼也幫不了你。」");
+	message("「沒有曼陀羅根，我什麼也幫不了你。」");
 	say();
-	message("「回到僧侶島去，帶著新鮮的曼德拉草根回來！」");
+	message("「回到僧侶島去，帶著新鮮的曼陀羅根回來！」");
 	say();
 labelFunc0411_0B03:
 	case "再見" attend labelFunc0411_0B2D:

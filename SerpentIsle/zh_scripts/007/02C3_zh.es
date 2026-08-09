@@ -60,12 +60,12 @@ labelFunc02C3_00FD:
 	goto labelFunc02C3_043B;
 labelFunc02C3_0112:
 	if (!(var0000 == 0x0004)) goto labelFunc02C3_0123;
-	message("創造靈魂稜鏡（Create Soul Prism）~~ 這個法術會對稜鏡施法，使其成為靈魂的容器。儘管很強大，但這個法術的應用有限。所需的魔法藥材是：硫磺灰燼（sulfuric ash）、血苔蘚（blood moss）、大蒜（garlic）、曼德拉草根（mandrake root）、蜘蛛絲（spider silk）和巨蛇鱗片（serpent scales）。 ");
+	message("創造靈魂稜鏡（Create Soul Prism）~~ 這個法術會對稜鏡施法，使其成為靈魂的容器。儘管很強大，但這個法術的應用有限。所需的魔法藥材是：硫磺灰燼（sulfuric ash）、血苔蘚（blood moss）、大蒜（garlic）、曼陀羅根（mandrake root）、蜘蛛絲（spider silk）和巨蛇鱗片（serpent scales）。 ");
 	say();
 	goto labelFunc02C3_043B;
 labelFunc02C3_0123:
 	if (!(var0000 == 0x0005)) goto labelFunc02C3_0134;
-	message("創造魔導人偶（Create Automata）~~ 這個法術的名字其實起錯了，因為它並不創造魔導人偶，而是修復它們。如果你有一個損壞的魔導人偶，只需對著身體施放這個法術，它就會完全恢復。施放這個法術所需的魔法藥材如下：硫磺灰燼（sulfuric ash）、曼德拉草根（mandrake root）、蜘蛛絲（spider silk）和巨蛇鱗片（serpent scales）。 ");
+	message("創造魔導人偶（Create Automata）~~ 這個法術的名字其實起錯了，因為它並不創造魔導人偶，而是修復它們。如果你有一個損壞的魔導人偶，只需對著身體施放這個法術，它就會完全恢復。施放這個法術所需的魔法藥材如下：硫磺灰燼（sulfuric ash）、曼陀羅根（mandrake root）、蜘蛛絲（spider silk）和巨蛇鱗片（serpent scales）。 ");
 	say();
 	goto labelFunc02C3_043B;
 labelFunc02C3_0134:
