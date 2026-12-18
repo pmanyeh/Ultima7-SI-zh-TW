@@ -22,10 +22,10 @@ labelFunc028A_0052:
 	var0003 = ((" " + "東經 " + Func097E(var0001)) + " 度");
 labelFunc028A_0063:
 	if (!(var0002 < 0x0000)) goto labelFunc028A_0081;
-	var0004 = ((" " + "北緯" + Func097E(var0002)) + " 度");
+	var0004 = ((" " + "北緯 " + Func097E(var0002)) + " 度");
 	goto labelFunc028A_0092;
 labelFunc028A_0081:
-	var0004 = ((" " + "南緯" + Func097E(var0002)) + " 度");
+	var0004 = ((" " + "南緯 " + Func097E(var0002)) + " 度");
 labelFunc028A_0092:
 	if (!(!UI_is_pc_inside())) goto labelFunc028A_00A9;
 	UI_item_say(item, (var0004 + var0003));
